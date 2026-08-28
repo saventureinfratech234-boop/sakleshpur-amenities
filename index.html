@@ -18,217 +18,1981 @@
 </head>
 <body>
 
+
+<!-- =====================================================
+     AMENITIES SECTION
+===================================================== -->
+
 <section class="amenities">
 
-<div class="amenities-box">
+    <div class="amenities-box">
+
+
+        <!-- TITLE -->
 
         <div class="amenities-title">
+
             <h2>AMENITIES</h2>
-            <p>Where the simplicity of the land meets the luxury of leisure.</p>
+
+            <p>
+                Where the simplicity of the land meets the luxury of leisure.
+            </p>
+
         </div>
 
-<!-- ICON BOXES -->
-
-<div class="amenities-slider">
-
-    <button class="slider-btn prev">&#10094;</button>
-
-<div class="cards">
-
-<div class="card">
-
-    <img src="images/security.jpg"
-         alt="24/7 Security"
-         class="amenity-img"
-         onclick="openImage('images/security.jpg')">
-
-    <h5>24/7 SECURITY</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/children.jpg"
-         alt="Children's Play Area"
-         class="amenity-img"
-         onclick="openImage('images/children.jpg')">
-
-    <h5>CHILDREN'S PLAY AREA</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/library.jpg"
-         alt="Library"
-         class="amenity-img"
-         onclick="openImage('images/library.jpg')">
-
-    <h5>LIBRARY</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/swimming.jpg"
-         alt="Swimming Pool"
-         class="amenity-img"
-         onclick="openImage('images/swimming.jpg')">
-
-    <h5>SWIMMING POOL</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/gymnasium.jpg"
-         alt="Gymnasium"
-         class="amenity-img"
-         onclick="openImage('images/gymnasium.jpg')">
-
-    <h5>GYMNASIUM</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/table.jpg"
-         alt="Table"
-         class="amenity-img"
-         onclick="openImage('images/table.jpg')">
-
-    <h5>TABLE-TENNIS</h5>
-
-</div>
 
 
-<div class="card">
+        <!-- =================================================
+             AMENITIES SLIDER
+        ================================================== -->
 
-    <img src="images/spa.jpg"
-         alt="Spa"
-         class="amenity-img"
-         onclick="openImage('images/spa.jpg')">
-
-    <h5>SPA</h5>
-
-</div>
-
-<div class="card">
-
-    <img src="images/jacuzzi.jpg"
-         alt="Jacuzzi"
-         class="amenity-img"
-         onclick="openImage('images/jacuzzi.jpg')">
-
-    <h5>JACUZZI</h5>
-
-</div>
+        <div class="amenities-slider">
 
 
-</div>
+            <!-- PREVIOUS -->
 
- <button class="slider-btn next">&#10095;</button>
+            <button class="slider-btn prev"
+                    type="button"
+                    aria-label="Previous amenities">
 
-</div>
+                &#10094;
 
-</div>
+            </button>
+
+
+
+            <!-- CARDS -->
+
+            <div class="cards">
+
+
+                <!-- 1 -->
+
+                <div class="card">
+
+                    <img src="images/security.jpg"
+                         alt="24/7 Security"
+                         class="amenity-img"
+                         onclick="openAmenityImage(0)">
+
+                    <h5>
+                        24/7 SECURITY
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 2 -->
+
+                <div class="card">
+
+                    <img src="images/children.jpg"
+                         alt="Children's Play Area"
+                         class="amenity-img"
+                         onclick="openAmenityImage(1)">
+
+                    <h5>
+                        CHILDREN'S PLAY AREA
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 3 -->
+
+                <div class="card">
+
+                    <img src="images/library.jpg"
+                         alt="Library"
+                         class="amenity-img"
+                         onclick="openAmenityImage(2)">
+
+                    <h5>
+                        LIBRARY
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 4 -->
+
+                <div class="card">
+
+                    <img src="images/swimming.jpg"
+                         alt="Swimming Pool"
+                         class="amenity-img"
+                         onclick="openAmenityImage(3)">
+
+                    <h5>
+                        SWIMMING POOL
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 5 -->
+
+                <div class="card">
+
+                    <img src="images/gymnasium.jpg"
+                         alt="Gymnasium"
+                         class="amenity-img"
+                         onclick="openAmenityImage(4)">
+
+                    <h5>
+                        GYMNASIUM
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 6 -->
+
+                <div class="card">
+
+                    <img src="images/table.jpg"
+                         alt="Table Tennis"
+                         class="amenity-img"
+                         onclick="openAmenityImage(5)">
+
+                    <h5>
+                        TABLE-TENNIS
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 7 -->
+
+                <div class="card">
+
+                    <img src="images/spa.jpg"
+                         alt="Spa"
+                         class="amenity-img"
+                         onclick="openAmenityImage(6)">
+
+                    <h5>
+                        SPA
+                    </h5>
+
+                </div>
+
+
+
+                <!-- 8 -->
+
+                <div class="card">
+
+                    <img src="images/jacuzzi.jpg"
+                         alt="Jacuzzi"
+                         class="amenity-img"
+                         onclick="openAmenityImage(7)">
+
+                    <h5>
+                        JACUZZI
+                    </h5>
+
+                </div>
+
+
+            </div>
+            <!-- END CARDS -->
+
+
+
+            <!-- NEXT -->
+
+            <button class="slider-btn next"
+                    type="button"
+                    aria-label="Next amenities">
+
+                &#10095;
+
+            </button>
+
+
+        </div>
+        <!-- END AMENITIES SLIDER -->
+
+
+    </div>
+    <!-- END AMENITIES BOX -->
 
 </section>
 
-<!-- Image Popup -->
 
-<div class="image-popup" id="imagePopup">
 
-    <span class="close-btn" onclick="closeImage()">&times;</span>
+<!-- =====================================================
+     AMENITY IMAGE LIGHTBOX
+===================================================== -->
 
-    <img id="popupImage" src="" alt="Amenity Image">
+<div id="amenityPopup"
+     class="amenity-popup">
+
+
+    <!-- PREVIOUS IMAGE -->
+
+    <button class="amenity-popup-btn amenity-popup-prev"
+            type="button"
+            onclick="event.stopPropagation(); amenityPopupPrev();"
+            aria-label="Previous amenity image">
+
+        &#10094;
+
+    </button>
+
+
+
+    <!-- IMAGE + CAPTION -->
+
+    <div class="amenity-popup-container"
+         onclick="event.stopPropagation()">
+
+
+        <img id="amenityPopupImg"
+             src=""
+             alt="Amenity Image">
+
+
+        <div id="amenityPopupCaption"
+             class="amenity-popup-caption">
+        </div>
+
+
+    </div>
+
+
+
+    <!-- NEXT IMAGE -->
+
+    <button class="amenity-popup-btn amenity-popup-next"
+            type="button"
+            onclick="event.stopPropagation(); amenityPopupNext();"
+            aria-label="Next amenity image">
+
+        &#10095;
+
+    </button>
+
+
+
+    <!-- CLOSE -->
+
+    <button class="amenity-popup-close"
+            type="button"
+            onclick="closeAmenityImage(event)"
+            aria-label="Close">
+
+        &times;
+
+    </button>
+
 
 </div>
 
+
+
+<!-- =====================================================
+     BLESSED BY LAND & LEGEND
+===================================================== -->
+
+<section class="legend-section">
+
+    <div class="legend-box">
+
+
+        <!-- TITLE -->
+
+        <div class="legend-title">
+
+            <h2>
+                SPECIFICATIONS
+            </h2>
+
+
+            <p>
+                Discover the temples, landscapes and legendary places
+                surrounding your destination.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             LEGEND SLIDER
+        ================================================== -->
+
+        <div class="legend-slider">
+
+
+            <!-- PREVIOUS -->
+
+            <button class="legend-slide-btn legend-prev"
+                    type="button"
+                    onclick="legendSlideLeft()"
+                    aria-label="Previous places">
+
+                &#10094;
+
+            </button>
+
+
+
+            <!-- TRACK -->
+
+            <div class="legend-track"
+                 id="legendTrack">
+
+
+                <!-- 1 -->
+
+                <div class="legend-card">
+
+                    <img src="images/manjunatha.jpg"
+                         onclick="openLegendImage(0)"
+                         alt="Sri Manjunatha Swamy Temple">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Sri Manjunatha Swamy Temple - 10 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 2 -->
+
+                <div class="legend-card">
+
+                    <img src="images/netravathi.jpg"
+                         onclick="openLegendImage(1)"
+                         alt="Netravathi Dam">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Netravathi Dam - 3 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 3 -->
+
+                <div class="legend-card">
+
+                    <img src="images/sringeri.jpg"
+                         onclick="openLegendImage(2)"
+                         alt="Sringeri Sharadamba">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Sringeri Sharadamba - 11 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 4 -->
+
+                <div class="legend-card">
+
+                    <img src="images/kukke.jpg"
+                         onclick="openLegendImage(3)"
+                         alt="Sri Kukke Subbramanya Swamy Temple">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Sri Kukke Subbramanya Swamy Temple - 13 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 5 -->
+
+                <div class="legend-card">
+
+                    <img src="images/ganesha.jpg"
+                         onclick="openLegendImage(4)"
+                         alt="Sowthadka Maha Ganapathi">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Sowthadka Maha Ganapathi - 16 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 6 -->
+
+                <div class="legend-card">
+
+                    <img src="images/rama.jpg"
+                         onclick="openLegendImage(5)"
+                         alt="Sree Rama Kshetra">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Sree Rama Kshetra - 11.9 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 7 -->
+
+                <div class="legend-card">
+
+                    <img src="images/Bylakuppe.jpg"
+                         onclick="openLegendImage(6)"
+                         alt="Bylakuppe">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Bylakuppe - 16 km
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- 8 -->
+
+                <div class="legend-card">
+
+                    <img src="images/bisle.jpg"
+                         onclick="openLegendImage(7)"
+                         alt="Bisle Ghat">
+
+                    <p>
+
+                        <span>📍</span>
+
+                        Bisle Ghat - 16 km
+
+                    </p>
+
+                </div>
+
+
+            </div>
+            <!-- END LEGEND TRACK -->
+
+
+
+            <!-- NEXT -->
+
+            <button class="legend-slide-btn legend-next"
+                    type="button"
+                    onclick="legendSlideRight()"
+                    aria-label="Next places">
+
+                &#10095;
+
+            </button>
+
+
+        </div>
+        <!-- END LEGEND SLIDER -->
+
+
+    </div>
+    <!-- END LEGEND BOX -->
+
+</section>
+
+
+
+<!-- =====================================================
+     LEGEND IMAGE POPUP
+===================================================== -->
+
+<div id="legendPopup"
+     class="legend-popup">
+
+
+    <!-- PREVIOUS -->
+
+    <button class="legend-popup-btn legend-popup-prev"
+            type="button"
+            onclick="event.stopPropagation(); legendPopupPrev();"
+            aria-label="Previous image">
+
+        &#10094;
+
+    </button>
+
+
+
+    <!-- IMAGE + CAPTION -->
+
+    <div class="legend-popup-container"
+         onclick="event.stopPropagation()">
+
+
+        <img id="legendPopupImg"
+             src=""
+             alt="">
+
+
+        <div id="legendPopupCaption"
+             class="legend-popup-caption">
+        </div>
+
+
+    </div>
+
+
+
+    <!-- NEXT -->
+
+    <button class="legend-popup-btn legend-popup-next"
+            type="button"
+            onclick="event.stopPropagation(); legendPopupNext();"
+            aria-label="Next image">
+
+        &#10095;
+
+    </button>
+
+
+
+    <!-- CLOSE -->
+
+    <button class="legend-popup-close"
+            type="button"
+            onclick="closeLegendImage(event)"
+            aria-label="Close">
+
+        &times;
+
+    </button>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
 <script>
 
-const popup = document.getElementById("imagePopup");
-const popupImage = document.getElementById("popupImage");
 
-function openImage(image){
-    popup.classList.add("active");
-    popupImage.src = image;
+/* =====================================================
+   AMENITIES SLIDER
+===================================================== */
+
+const amenitySlider =
+    document.querySelector(".amenities-slider");
+
+const amenityTrack =
+    amenitySlider.querySelector(".cards");
+
+const amenityNext =
+    amenitySlider.querySelector(".next");
+
+const amenityPrev =
+    amenitySlider.querySelector(".prev");
+
+let amenityTimer;
+
+
+
+/* =====================================================
+   AMENITY DATA
+===================================================== */
+
+const amenityImages = [
+
+    {
+        src: "images/security.jpg",
+        caption: "24/7 SECURITY"
+    },
+
+    {
+        src: "images/children.jpg",
+        caption: "CHILDREN'S PLAY AREA"
+    },
+
+    {
+        src: "images/library.jpg",
+        caption: "LIBRARY"
+    },
+
+    {
+        src: "images/swimming.jpg",
+        caption: "SWIMMING POOL"
+    },
+
+    {
+        src: "images/gymnasium.jpg",
+        caption: "GYMNASIUM"
+    },
+
+    {
+        src: "images/table.jpg",
+        caption: "TABLE-TENNIS"
+    },
+
+    {
+        src: "images/spa.jpg",
+        caption: "SPA"
+    },
+
+    {
+        src: "images/jacuzzi.jpg",
+        caption: "JACUZZI"
+    }
+
+];
+
+
+
+/* =====================================================
+   AMENITY SCROLL AMOUNT
+===================================================== */
+
+function getAmenityScrollAmount() {
+
+    const card =
+        amenityTrack.querySelector(".card");
+
+
+    if (!card) {
+
+        return 300;
+
+    }
+
+
+    const gap =
+        parseInt(
+            window.getComputedStyle(
+                amenityTrack
+            ).gap
+        ) || 20;
+
+
+    return card.offsetWidth + gap;
+
 }
 
-function closeImage(){
-    popup.classList.remove("active");
+
+
+/* =====================================================
+   AMENITY END CHECK
+===================================================== */
+
+function isAmenityAtEnd() {
+
+    return (
+        amenityTrack.scrollLeft +
+        amenityTrack.clientWidth >=
+        amenityTrack.scrollWidth - 5
+    );
+
 }
 
-popup.addEventListener("click",function(e){
-    if(e.target===popup){
-        closeImage();
-    }
-});
 
-document.addEventListener("keydown",function(e){
-    if(e.key==="Escape"){
-        closeImage();
-    }
-});
 
-document.querySelectorAll(".amenities-slider").forEach(slider=>{
+/* =====================================================
+   AMENITY NEXT
+===================================================== */
 
-    const track=slider.querySelector(".cards");
-    const next=slider.querySelector(".next");
-    const prev=slider.querySelector(".prev");
+function amenityNextSlide() {
 
-    const scrollAmount=270;
+    if (isAmenityAtEnd()) {
 
-    next.addEventListener("click",()=>{
+        amenityTrack.scrollTo({
 
-        track.scrollBy({
-            left:scrollAmount,
-            behavior:"smooth"
+            left: 0,
+
+            behavior: "smooth"
+
         });
 
-    });
+    }
 
-    prev.addEventListener("click",()=>{
+    else {
 
-        track.scrollBy({
-            left:-scrollAmount,
-            behavior:"smooth"
+        amenityTrack.scrollBy({
+
+            left:
+                getAmenityScrollAmount(),
+
+            behavior: "smooth"
+
         });
 
-    });
+    }
 
-    setInterval(()=>{
+}
 
-        if(track.scrollLeft+track.clientWidth>=track.scrollWidth-5){
 
-            track.scrollTo({
-                left:0,
-                behavior:"smooth"
-            });
 
-        }else{
+/* =====================================================
+   AMENITY PREVIOUS
+===================================================== */
 
-            track.scrollBy({
-                left:scrollAmount,
-                behavior:"smooth"
+function amenityPreviousSlide() {
+
+    if (amenityTrack.scrollLeft <= 5) {
+
+        amenityTrack.scrollTo({
+
+            left:
+                amenityTrack.scrollWidth,
+
+            behavior: "smooth"
+
+        });
+
+    }
+
+    else {
+
+        amenityTrack.scrollBy({
+
+            left:
+                -getAmenityScrollAmount(),
+
+            behavior: "smooth"
+
+        });
+
+    }
+
+}
+
+
+
+/* =====================================================
+   AMENITY BUTTONS
+===================================================== */
+
+amenityNext.addEventListener(
+    "click",
+    function() {
+
+        amenityNextSlide();
+
+        restartAmenityTimer();
+
+    }
+);
+
+
+amenityPrev.addEventListener(
+    "click",
+    function() {
+
+        amenityPreviousSlide();
+
+        restartAmenityTimer();
+
+    }
+);
+
+
+
+/* =====================================================
+   AMENITY AUTO SLIDE
+===================================================== */
+
+function startAmenityTimer() {
+
+    clearInterval(amenityTimer);
+
+
+    amenityTimer =
+        setInterval(
+            amenityNextSlide,
+            3500
+        );
+
+}
+
+
+function restartAmenityTimer() {
+
+    clearInterval(amenityTimer);
+
+    startAmenityTimer();
+
+}
+
+
+
+/* =====================================================
+   AMENITY PAUSE ON HOVER
+===================================================== */
+
+amenitySlider.addEventListener(
+    "mouseenter",
+    function() {
+
+        clearInterval(amenityTimer);
+
+    }
+);
+
+
+amenitySlider.addEventListener(
+    "mouseleave",
+    function() {
+
+        startAmenityTimer();
+
+    }
+);
+
+
+
+/* =====================================================
+   AMENITY IMAGE POPUP
+===================================================== */
+
+const amenityPopup =
+    document.getElementById(
+        "amenityPopup"
+    );
+
+
+const amenityPopupImg =
+    document.getElementById(
+        "amenityPopupImg"
+    );
+
+
+const amenityPopupCaption =
+    document.getElementById(
+        "amenityPopupCaption"
+    );
+
+
+let amenityPopupIndex = 0;
+
+let amenityPopupTimer;
+
+
+
+/* =====================================================
+   SHOW AMENITY POPUP IMAGE
+===================================================== */
+
+function showAmenityPopupImage() {
+
+    const item =
+        amenityImages[
+            amenityPopupIndex
+        ];
+
+
+    amenityPopupImg.style.opacity =
+        "0";
+
+
+    setTimeout(
+        function() {
+
+            amenityPopupImg.src =
+                item.src;
+
+
+            amenityPopupImg.alt =
+                item.caption;
+
+
+            amenityPopupCaption.textContent =
+                item.caption;
+
+
+            amenityPopupImg.style.opacity =
+                "1";
+
+        },
+        150
+    );
+
+}
+
+
+
+/* =====================================================
+   OPEN AMENITY POPUP
+===================================================== */
+
+function openAmenityImage(index) {
+
+    amenityPopupIndex =
+        index;
+
+
+    showAmenityPopupImage();
+
+
+    amenityPopup.style.display =
+        "flex";
+
+
+    document.body.style.overflow =
+        "hidden";
+
+
+    startAmenityPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   NEXT AMENITY POPUP
+===================================================== */
+
+function amenityPopupNext() {
+
+    amenityPopupIndex++;
+
+
+    if (
+        amenityPopupIndex >=
+        amenityImages.length
+    ) {
+
+        amenityPopupIndex = 0;
+
+    }
+
+
+    showAmenityPopupImage();
+
+
+    restartAmenityPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   PREVIOUS AMENITY POPUP
+===================================================== */
+
+function amenityPopupPrev() {
+
+    amenityPopupIndex--;
+
+
+    if (amenityPopupIndex < 0) {
+
+        amenityPopupIndex =
+            amenityImages.length - 1;
+
+    }
+
+
+    showAmenityPopupImage();
+
+
+    restartAmenityPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   AMENITY POPUP AUTO SLIDE
+===================================================== */
+
+function startAmenityPopupAutoSlide() {
+
+    clearInterval(
+        amenityPopupTimer
+    );
+
+
+    amenityPopupTimer =
+        setInterval(
+            amenityPopupNext,
+            4000
+        );
+
+}
+
+
+function restartAmenityPopupAutoSlide() {
+
+    clearInterval(
+        amenityPopupTimer
+    );
+
+
+    startAmenityPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   CLOSE AMENITY POPUP
+===================================================== */
+
+function closeAmenityImage(event) {
+
+    if (
+        event &&
+        event.target !==
+        amenityPopup &&
+        !event.target.classList.contains(
+            "amenity-popup-close"
+        )
+    ) {
+
+        return;
+
+    }
+
+
+    amenityPopup.style.display =
+        "none";
+
+
+    clearInterval(
+        amenityPopupTimer
+    );
+
+
+    amenityPopupImg.src =
+        "";
+
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+
+/* =====================================================
+   AMENITY POPUP BACKGROUND CLICK
+===================================================== */
+
+amenityPopup.addEventListener(
+    "click",
+    function(event) {
+
+        if (
+            event.target ===
+            amenityPopup
+        ) {
+
+            closeAmenityImage(event);
+
+        }
+
+    }
+);
+
+
+
+/* =====================================================
+   BLESSED BY LAND SLIDER
+===================================================== */
+
+const legendTrack =
+    document.getElementById(
+        "legendTrack"
+    );
+
+
+const legendCards =
+    document.querySelectorAll(
+        ".legend-card"
+    );
+
+
+const legendSlider =
+    document.querySelector(
+        ".legend-slider"
+    );
+
+
+let legendIndex = 0;
+
+let legendAutoTimer;
+
+
+
+/* =====================================================
+   LEGEND CARD WIDTH
+===================================================== */
+
+function getLegendSlideWidth() {
+
+    if (
+        !legendCards.length
+    ) {
+
+        return 0;
+
+    }
+
+
+    const gap =
+        parseInt(
+            window.getComputedStyle(
+                legendTrack
+            ).gap
+        ) || 20;
+
+
+    return (
+        legendCards[0].offsetWidth +
+        gap
+    );
+
+}
+
+
+
+/* =====================================================
+   LEGEND MAX INDEX
+===================================================== */
+
+function getLegendMaxIndex() {
+
+    if (
+        !legendCards.length
+    ) {
+
+        return 0;
+
+    }
+
+
+    const slideWidth =
+        getLegendSlideWidth();
+
+
+    const availableWidth =
+        legendSlider.clientWidth -
+        140;
+
+
+    const totalWidth =
+        legendCards.length *
+        slideWidth -
+        20;
+
+
+    const maxMove =
+        totalWidth -
+        availableWidth;
+
+
+    if (
+        maxMove <= 0
+    ) {
+
+        return 0;
+
+    }
+
+
+    return Math.ceil(
+        maxMove /
+        slideWidth
+    );
+
+}
+
+
+
+/* =====================================================
+   MOVE LEGEND
+===================================================== */
+
+function moveLegendSlider() {
+
+    const slideWidth =
+        getLegendSlideWidth();
+
+
+    const maxIndex =
+        getLegendMaxIndex();
+
+
+    if (
+        legendIndex >
+        maxIndex
+    ) {
+
+        legendIndex =
+            maxIndex;
+
+    }
+
+
+    legendTrack.style.transform =
+        "translateX(-" +
+        (
+            legendIndex *
+            slideWidth
+        ) +
+        "px)";
+
+}
+
+
+
+/* =====================================================
+   LEGEND NEXT
+===================================================== */
+
+function legendSlideRight() {
+
+    const maxIndex =
+        getLegendMaxIndex();
+
+
+    if (
+        legendIndex <
+        maxIndex
+    ) {
+
+        legendIndex++;
+
+    }
+
+    else {
+
+        legendIndex = 0;
+
+    }
+
+
+    moveLegendSlider();
+
+}
+
+
+
+/* =====================================================
+   LEGEND PREVIOUS
+===================================================== */
+
+function legendSlideLeft() {
+
+    const maxIndex =
+        getLegendMaxIndex();
+
+
+    if (
+        legendIndex > 0
+    ) {
+
+        legendIndex--;
+
+    }
+
+    else {
+
+        legendIndex =
+            maxIndex;
+
+    }
+
+
+    moveLegendSlider();
+
+
+    restartLegendAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   LEGEND AUTO SLIDE
+===================================================== */
+
+function startLegendAutoSlide() {
+
+    clearInterval(
+        legendAutoTimer
+    );
+
+
+    legendAutoTimer =
+        setInterval(
+            legendSlideRight,
+            3500
+        );
+
+}
+
+
+function restartLegendAutoSlide() {
+
+    clearInterval(
+        legendAutoTimer
+    );
+
+
+    startLegendAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   LEGEND PAUSE ON HOVER
+===================================================== */
+
+legendSlider.addEventListener(
+    "mouseenter",
+    function() {
+
+        clearInterval(
+            legendAutoTimer
+        );
+
+    }
+);
+
+
+legendSlider.addEventListener(
+    "mouseleave",
+    function() {
+
+        startLegendAutoSlide();
+
+    }
+);
+
+
+
+/* =====================================================
+   LEGEND POPUP
+===================================================== */
+
+const legendPopup =
+    document.getElementById(
+        "legendPopup"
+    );
+
+
+const legendPopupImg =
+    document.getElementById(
+        "legendPopupImg"
+    );
+
+
+const legendPopupCaption =
+    document.getElementById(
+        "legendPopupCaption"
+    );
+
+
+
+/* =====================================================
+   LEGEND IMAGE DATA
+===================================================== */
+
+const legendImages = [
+
+    {
+        src:
+            "images/manjunatha.jpg",
+
+        caption:
+            "📍 Sri Manjunatha Swamy Temple - 10 km"
+    },
+
+
+    {
+        src:
+            "images/netravathi.jpg",
+
+        caption:
+            "📍 Netravathi Dam - 3 km"
+    },
+
+
+    {
+        src:
+            "images/sringeri.jpg",
+
+        caption:
+            "📍 Sringeri Sharadamba - 11 km"
+    },
+
+
+    {
+        src:
+            "images/kukke.jpg",
+
+        caption:
+            "📍 Sri Kukke Subbramanya Swamy Temple - 13 km"
+    },
+
+
+    {
+        src:
+            "images/ganesha.jpg",
+
+        caption:
+            "📍 Sowthadka Maha Ganapathi - 16 km"
+    },
+
+
+    {
+        src:
+            "images/rama.jpg",
+
+        caption:
+            "📍 Sree Rama Kshetra - 11.9 km"
+    },
+
+
+    {
+        src:
+            "images/Bylakuppe.jpg",
+
+        caption:
+            "📍 Bylakuppe - 16 km"
+    },
+
+
+    {
+        src:
+            "images/bisle.jpg",
+
+        caption:
+            "📍 Bisle Ghat - 16 km"
+    }
+
+];
+
+
+let legendPopupIndex = 0;
+
+let legendPopupTimer;
+
+
+
+/* =====================================================
+   SHOW LEGEND POPUP IMAGE
+===================================================== */
+
+function showLegendPopupImage() {
+
+    const item =
+        legendImages[
+            legendPopupIndex
+        ];
+
+
+    legendPopupImg.style.opacity =
+        "0";
+
+
+    setTimeout(
+        function() {
+
+            legendPopupImg.src =
+                item.src;
+
+
+            legendPopupImg.alt =
+                item.caption;
+
+
+            legendPopupCaption.textContent =
+                item.caption;
+
+
+            legendPopupImg.style.opacity =
+                "1";
+
+        },
+        150
+    );
+
+}
+
+
+
+/* =====================================================
+   OPEN LEGEND POPUP
+===================================================== */
+
+function openLegendImage(index) {
+
+    legendPopupIndex =
+        index;
+
+
+    showLegendPopupImage();
+
+
+    legendPopup.style.display =
+        "flex";
+
+
+    document.body.style.overflow =
+        "hidden";
+
+
+    startLegendPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   NEXT LEGEND POPUP
+===================================================== */
+
+function legendPopupNext() {
+
+    legendPopupIndex++;
+
+
+    if (
+        legendPopupIndex >=
+        legendImages.length
+    ) {
+
+        legendPopupIndex = 0;
+
+    }
+
+
+    showLegendPopupImage();
+
+
+    restartLegendPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   PREVIOUS LEGEND POPUP
+===================================================== */
+
+function legendPopupPrev() {
+
+    legendPopupIndex--;
+
+
+    if (
+        legendPopupIndex < 0
+    ) {
+
+        legendPopupIndex =
+            legendImages.length - 1;
+
+    }
+
+
+    showLegendPopupImage();
+
+
+    restartLegendPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   LEGEND POPUP AUTO SLIDE
+===================================================== */
+
+function startLegendPopupAutoSlide() {
+
+    clearInterval(
+        legendPopupTimer
+    );
+
+
+    legendPopupTimer =
+        setInterval(
+            legendPopupNext,
+            4000
+        );
+
+}
+
+
+function restartLegendPopupAutoSlide() {
+
+    clearInterval(
+        legendPopupTimer
+    );
+
+
+    startLegendPopupAutoSlide();
+
+}
+
+
+
+/* =====================================================
+   CLOSE LEGEND POPUP
+===================================================== */
+
+function closeLegendImage(event) {
+
+    if (
+        event &&
+        event.target !==
+        legendPopup &&
+        !event.target.classList.contains(
+            "legend-popup-close"
+        )
+    ) {
+
+        return;
+
+    }
+
+
+    legendPopup.style.display =
+        "none";
+
+
+    clearInterval(
+        legendPopupTimer
+    );
+
+
+    legendPopupImg.src =
+        "";
+
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+
+/* =====================================================
+   LEGEND BACKGROUND CLICK
+===================================================== */
+
+legendPopup.addEventListener(
+    "click",
+    function(event) {
+
+        if (
+            event.target ===
+            legendPopup
+        ) {
+
+            closeLegendImage(event);
+
+        }
+
+    }
+);
+
+
+
+/* =====================================================
+   KEYBOARD CONTROLS
+===================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event) {
+
+
+        /* AMENITY POPUP */
+
+        if (
+            amenityPopup.style.display ===
+            "flex"
+        ) {
+
+            if (
+                event.key ===
+                "ArrowRight"
+            ) {
+
+                amenityPopupNext();
+
+            }
+
+
+            if (
+                event.key ===
+                "ArrowLeft"
+            ) {
+
+                amenityPopupPrev();
+
+            }
+
+
+            if (
+                event.key ===
+                "Escape"
+            ) {
+
+                closeAmenityImage({
+                    target:
+                        amenityPopup
+                });
+
+            }
+
+
+            return;
+
+        }
+
+
+
+        /* LEGEND POPUP */
+
+        if (
+            legendPopup.style.display !==
+            "flex"
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+            event.key ===
+            "ArrowRight"
+        ) {
+
+            legendPopupNext();
+
+        }
+
+
+        if (
+            event.key ===
+            "ArrowLeft"
+        ) {
+
+            legendPopupPrev();
+
+        }
+
+
+        if (
+            event.key ===
+            "Escape"
+        ) {
+
+            closeLegendImage({
+                target:
+                    legendPopup
             });
 
         }
 
-    },3000);
+    }
+);
 
-});
+
+
+/* =====================================================
+   AMENITY POPUP MOBILE SWIPE
+===================================================== */
+
+let amenityTouchStartX = 0;
+
+
+amenityPopup.addEventListener(
+    "touchstart",
+    function(event) {
+
+        amenityTouchStartX =
+            event.changedTouches[0]
+                .screenX;
+
+    }
+);
+
+
+amenityPopup.addEventListener(
+    "touchend",
+    function(event) {
+
+        const touchEndX =
+            event.changedTouches[0]
+                .screenX;
+
+
+        const distance =
+            touchEndX -
+            amenityTouchStartX;
+
+
+        if (
+            Math.abs(distance) <
+            50
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+            distance < 0
+        ) {
+
+            amenityPopupNext();
+
+        }
+
+        else {
+
+            amenityPopupPrev();
+
+        }
+
+    }
+);
+
+
+
+/* =====================================================
+   LEGEND POPUP MOBILE SWIPE
+===================================================== */
+
+let legendTouchStartX = 0;
+
+
+legendPopup.addEventListener(
+    "touchstart",
+    function(event) {
+
+        legendTouchStartX =
+            event.changedTouches[0]
+                .screenX;
+
+    }
+);
+
+
+legendPopup.addEventListener(
+    "touchend",
+    function(event) {
+
+        const touchEndX =
+            event.changedTouches[0]
+                .screenX;
+
+
+        const distance =
+            touchEndX -
+            legendTouchStartX;
+
+
+        if (
+            Math.abs(distance) <
+            50
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+            distance < 0
+        ) {
+
+            legendPopupNext();
+
+        }
+
+        else {
+
+            legendPopupPrev();
+
+        }
+
+    }
+);
+
+
+
+/* =====================================================
+   RESIZE
+===================================================== */
+
+window.addEventListener(
+    "resize",
+    function() {
+
+        moveLegendSlider();
+
+    }
+);
+
+
+
+/* =====================================================
+   START ALL SLIDERS
+===================================================== */
+
+moveLegendSlider();
+
+startAmenityTimer();
+
+startLegendAutoSlide();
+
 
 </script>
 
-
-<!-- EMBED ABOUT-US DESIGN -->
-
-<iframe 
-    src="https://saventureinfratech234-boop.github.io/specifications/" 
-    class="specific-frame"
-    title="About Saventure Infra Tech Page">
-</iframe>
 
 </body>
 </html>
