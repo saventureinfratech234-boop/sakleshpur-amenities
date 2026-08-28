@@ -1,626 +1,1675 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    font-family:'Poppins',sans-serif;
-    background:#fff;
-    color:#222;
+html {
+    scroll-behavior: smooth;
 }
 
-.amenities{
-    padding:60px 20px;
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+
+/* =========================================================
+   AMENITIES SECTION
+========================================================= */
+
+.amenities {
+    width: 100%;
+    padding: 70px 0;
     background: whitesmoke;
+    overflow: hidden;
 }
 
-.amenities-box{
-    max-width:1750px;
-    margin:auto;
-    background:sienna;
-    border:2px solid #e5e5e5;
-    border-radius:18px;
-    padding:50px;
-    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+/* =========================================================
+   AMENITIES MAIN BOX
+========================================================= */
+
+.amenities-box {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
+    padding: 55px 0 60px;
+    background: sienna;
+    border: 2px solid #e5e5e5;
+    border-radius: 0;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
 }
 
-.amenities-title{
-    text-align:center;
-    margin-bottom:45px;
+
+/* =========================================================
+   AMENITIES TITLE
+========================================================= */
+
+.amenities-title {
+    width: 100%;
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 40px;
 }
 
-.amenities-title h2{
-    font-size:42px;
-    color: white;
-    font-weight:700;
-    letter-spacing:2px;
+.amenities-title h2 {
+    margin: 0 0 12px;
+    font-size: 35px;
+    line-height: 1.3;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
-.amenities-title p{
-    font-style: italic;
-    font-size: 22px;
+.amenities-title p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.5;
     color: #fff;
     font-weight: 400;
-    letter-spacing: 2px;
+    font-style: italic;
+    letter-spacing: 1px;
 }
 
 
-/* ===========================
-   Amenities Slider
-=========================== */
+/* =========================================================
+   AMENITIES SLIDER
+========================================================= */
 
-.amenities-slider{
-    width:100%;
-    position:relative;
-    overflow:hidden;
-    padding:20px 60px;
-    box-sizing:border-box;
-    background:saddlebrown;
+.amenities-slider {
+    position: relative;
+    width: 100%;
+    padding: 20px 70px 25px;
+    overflow: hidden;
+    background: sienna;
 }
 
 
-/* Cards */
+/* =========================================================
+   AMENITIES CARDS TRACK
+========================================================= */
 
-.cards{
-    /* grid-template-columns:repeat(5,1fr); */
-    display:flex;
-    gap:8px;
-    overflow-x:auto;
-    scroll-behavior:smooth;
-    /* scrollbar-width:none; */
+.amenities .cards {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    padding: 10px 0 20px;
+
+    -ms-overflow-style: none;
 }
 
-.cards::-webkit-scrollbar{
-    display:none;
-}
-
-.card{
-    /* background: silver; */
-    border:1px solid #e8e8e8;
-    border-radius:15px;
-    padding:35px 20px;
-    text-align:center;
-    transition:.35s;
-
-    flex:0 0 260px;
-    height:220px;
-    background:#f7f7f7;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    cursor:pointer;
-}
-
-.card i{
-    font-size:55px;
-    color:#c4c4c4;
-    margin-bottom:20px;
-}
-
-.card h5{
-    font-weight:600;
-    color:#666;
-    margin:0;
-    font-size:15px;
-    letter-spacing:1px;
-    text-transform:uppercase;
-}
-
-.card:hover{
-    background:#ffffff;
-    transform:translateY(-8px);
-    box-shadow:0 15px 30px rgba(0,0,0,.12);
-}
-
-.card:hover i{
-    color:#ef5350;
-}
-
-.card:hover h5{
-    color:#222;
+.amenities .cards::-webkit-scrollbar {
+    display: none;
 }
 
 
-/* Image Popup */
+/* =========================================================
+   AMENITY CARD
+========================================================= */
 
-.image-popup{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    background:rgba(0,0,0,.95);
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    opacity:0;
-    visibility:hidden;
-    transition:.4s ease;
-    z-index:9999;
-}
+.amenities .card {
+    width: 290px;
+    min-width: 290px;
+    max-width: 290px;
+    height: 260px;
 
-.image-popup.active{
-    opacity:1;
-    visibility:visible;
-}
+    flex: 0 0 290px;
 
-.image-popup img{
-    max-width:90%;
-    max-height:90%;
-    border-radius:10px;
-    transform:scale(.8);
-    transition:.35s ease;
-    box-shadow:0 0 30px rgba(255,255,255,.2);
-}
+    padding: 25px 20px;
 
-.image-popup.active img{
-    transform:scale(1);
-}
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
-.close-btn{
-    position:absolute;
-    top:20px;
-    right:35px;
-    color:#fff;
-    font-size:55px;
-    cursor:pointer;
-    transition:.3s;
-}
+    text-align: center;
 
-.close-btn:hover{
-    color:#f35b5b;
-    transform:rotate(90deg);
-}
+    background: #fff;
 
-/* Cursor */
+    border: none;
+    border-radius: 8px;
 
-.card{
-    cursor:pointer;
+    overflow: hidden;
+
+    cursor: pointer;
+
+    scroll-snap-align: start;
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 
-.amenity-img{
-    width:100%;
-    height:100px;
-    object-fit:contain;
-    border-radius:10px;
-    cursor:pointer;
-    margin-bottom:18px;
-    opacity:.75;
-    transition:.3s;
-}
+/* =========================================================
+   AMENITY CARD HOVER
+========================================================= */
 
-.card:hover .amenity-img{
-    opacity:1;
-    transform:scale(1.08);
-}
+.amenities .card:hover {
+    transform: translateY(-5px);
 
-.amenity-img:hover{
-    transform:scale(1.05);
-    box-shadow:0 12px 25px rgba(0,0,0,.25);
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.18);
 }
 
 
-/* Left & Right Buttons */
+/* =========================================================
+   AMENITY IMAGE
+========================================================= */
 
-.slider-btn{
-    position:absolute;
-    top:50%;
-    transform:translateY(-50%);
-    width:42px;
-    height:42px;
-    border:none;
-    border-radius:50%;
-    background:#fff;
-    box-shadow:0 5px 15px rgba(0,0,0,.25);
-    font-size:24px;
-    cursor:pointer;
-    z-index:10;
-    transition:.3s;
-}
+.amenities .amenity-img {
+    display: block;
 
-.slider-btn:hover{
-    background:#ff5c5c;
-    color:#fff;
-}
+    width: 100%;
+    height: 150px;
 
-.prev{
-    left:10px;
-}
+    object-fit: cover;
 
-.next{
-    right:10px;
+    border-radius: 8px;
+
+    margin: 0 0 18px;
+
+    cursor: pointer;
+
+    opacity: 1;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.3s ease;
 }
 
 
-.specific-frame {
-  width: 100%;
-  height: 67vh;
-  border: none;
+/* =========================================================
+   AMENITY IMAGE HOVER
+========================================================= */
+
+.amenities .card:hover .amenity-img {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.20);
 }
 
 
+/* =========================================================
+   AMENITY CARD TITLE
+========================================================= */
+
+.amenities .card h5 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
 
 
-/* =====================================================
-   RESPONSIVE WEB DESIGN
-   ===================================================== */
+/* =========================================================
+   AMENITIES SLIDER BUTTONS
+========================================================= */
+
+.amenities .slider-btn {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    color: #222;
+
+    font-size: 28px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 100;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.20);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
 
 
-/* =========================
-   Large Tablets / Small Laptops
-   1200px and below
-========================= */
+/* =========================================================
+   AMENITIES BUTTON HOVER
+========================================================= */
 
-@media (max-width: 1200px){
+.amenities .slider-btn:hover {
+    background: #111;
+    color: #fff;
 
-    .amenities{
-        padding:50px 15px;
+    transform:
+        translateY(-50%)
+        scale(1.08);
+}
+
+
+/* =========================================================
+   AMENITIES PREVIOUS BUTTON
+========================================================= */
+
+.amenities .slider-btn.prev {
+    left: 12px;
+}
+
+
+/* =========================================================
+   AMENITIES NEXT BUTTON
+========================================================= */
+
+.amenities .slider-btn.next {
+    right: 12px;
+}
+
+
+/* =========================================================
+   AMENITIES IMAGE POPUP
+========================================================= */
+
+.amenity-popup {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 20px;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.94);
+
+    z-index: 99999;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   ACTIVE AMENITY POPUP
+========================================================= */
+
+.amenity-popup.active {
+    display: flex;
+}
+
+
+/* =========================================================
+   AMENITY POPUP CONTAINER
+========================================================= */
+
+.amenity-popup-container {
+    width: 90%;
+    max-width: 1200px;
+
+    height: 90vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   AMENITY POPUP IMAGE
+========================================================= */
+
+#amenityPopupImg {
+    display: block;
+
+    width: auto;
+
+    max-width: 85vw;
+
+    height: auto;
+
+    max-height: 78vh;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.60);
+
+    opacity: 1;
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   AMENITY POPUP CAPTION
+========================================================= */
+
+.amenity-popup-caption {
+    max-width: 85vw;
+
+    margin-top: 18px;
+
+    color: #fff;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   AMENITY POPUP ARROWS
+========================================================= */
+
+.amenity-popup-btn {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: #222;
+
+    font-size: 30px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 100001;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.30);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   AMENITY POPUP ARROW HOVER
+========================================================= */
+
+.amenity-popup-btn:hover {
+    background: #603728;
+
+    color: #fff;
+
+    transform:
+        translateY(-50%)
+        scale(1.08);
+}
+
+
+/* =========================================================
+   AMENITY POPUP PREVIOUS
+========================================================= */
+
+.amenity-popup-prev {
+    left: 25px;
+}
+
+
+/* =========================================================
+   AMENITY POPUP NEXT
+========================================================= */
+
+.amenity-popup-next {
+    right: 25px;
+}
+
+
+/* =========================================================
+   AMENITY POPUP CLOSE
+========================================================= */
+
+.amenity-popup-close {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    border-radius: 50%;
+
+    font-size: 45px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 100002;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   AMENITY POPUP CLOSE HOVER
+========================================================= */
+
+.amenity-popup-close:hover {
+    background: rgba(255, 255, 255, 0.20);
+
+    transform: scale(1.1);
+}
+
+
+/* =========================================================
+   BLESSED BY LAND & LEGEND
+========================================================= */
+
+.legend-section {
+    width: 100%;
+
+    padding: 70px 0;
+
+    background: whitesmoke;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LEGEND BOX
+========================================================= */
+
+.legend-box {
+    width: 100%;
+
+    max-width: 2000px;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LEGEND TITLE
+========================================================= */
+
+.legend-title {
+    width: 100%;
+
+    text-align: center;
+
+    padding: 0 20px;
+
+    margin-bottom: 40px;
+}
+
+
+.legend-title h2 {
+    margin: 0 0 12px;
+
+    font-size: 35px;
+
+    line-height: 1.3;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    color: #222;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   LEGEND DESCRIPTION
+   SAME STYLE AS AMENITIES <p>
+========================================================= */
+
+.legend-title p {
+    margin: 0;
+
+    padding: 0;
+
+    font-size: 20px;
+
+    line-height: 1.5;
+
+    color: #222;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   LEGEND SLIDER
+========================================================= */
+
+.legend-slider {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 2000px;
+
+    margin: 0 auto;
+
+    padding: 55px 70px;
+
+    overflow: hidden;
+
+    background: sienna;
+
+    border: 2px solid #e5e5e5;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   LEGEND TRACK
+========================================================= */
+
+.legend-track {
+    display: flex;
+
+    gap: 20px;
+
+    width: max-content;
+
+    transition:
+        transform 0.6s ease;
+
+    will-change: transform;
+}
+
+
+/* =========================================================
+   LEGEND CARD
+========================================================= */
+
+.legend-card {
+    width: 290px;
+
+    min-width: 290px;
+
+    flex: 0 0 290px;
+
+    overflow: hidden;
+
+    background: #fff;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================================
+   LEGEND CARD HOVER
+========================================================= */
+
+.legend-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   LEGEND IMAGE
+========================================================= */
+
+.legend-card img {
+    display: block;
+
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.4s ease;
+}
+
+
+.legend-card img:hover {
+    transform: scale(1.06);
+}
+
+
+/* =========================================================
+   LEGEND CARD TEXT
+========================================================= */
+
+.legend-card p {
+    min-height: 75px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    margin: 0;
+
+    padding: 15px;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    font-style: normal;
+
+    line-height: 1.35;
+
+    color: #222;
+
+    letter-spacing: 0;
+}
+
+
+.legend-card p span {
+    flex-shrink: 0;
+
+    color: red;
+}
+
+
+/* =========================================================
+   LEGEND SLIDER BUTTONS
+========================================================= */
+
+.legend-slide-btn {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    color: #222;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.2);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   LEGEND BUTTON HOVER
+========================================================= */
+
+.legend-slide-btn:hover {
+    background: #111;
+
+    color: #fff;
+
+    transform:
+        translateY(-50%)
+        scale(1.08);
+}
+
+
+/* =========================================================
+   LEGEND PREVIOUS
+========================================================= */
+
+.legend-prev {
+    left: 15px;
+}
+
+
+/* =========================================================
+   LEGEND NEXT
+========================================================= */
+
+.legend-next {
+    right: 15px;
+}
+
+
+/* =========================================================
+   LEGEND POPUP
+========================================================= */
+
+.legend-popup {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 20px;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.94);
+
+    z-index: 99999;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LEGEND POPUP CONTAINER
+========================================================= */
+
+.legend-popup-container {
+    width: 90%;
+
+    max-width: 1200px;
+
+    height: 90vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =========================================================
+   LEGEND POPUP IMAGE
+========================================================= */
+
+#legendPopupImg {
+    display: block;
+
+    width: auto;
+
+    max-width: 85vw;
+
+    height: auto;
+
+    max-height: 78vh;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.60);
+
+    transition:
+        opacity 0.15s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   LEGEND POPUP CAPTION
+========================================================= */
+
+.legend-popup-caption {
+    max-width: 85vw;
+
+    margin-top: 15px;
+
+    color: #fff;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   LEGEND POPUP ARROWS
+========================================================= */
+
+.legend-popup-btn {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: #222;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    z-index: 100001;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.30);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   LEGEND POPUP ARROW HOVER
+========================================================= */
+
+.legend-popup-btn:hover {
+    background: #603728;
+
+    color: #fff;
+
+    transform:
+        translateY(-50%)
+        scale(1.08);
+}
+
+
+/* =========================================================
+   LEGEND POPUP PREVIOUS
+========================================================= */
+
+.legend-popup-prev {
+    left: 25px;
+}
+
+
+/* =========================================================
+   LEGEND POPUP NEXT
+========================================================= */
+
+.legend-popup-next {
+    right: 25px;
+}
+
+
+/* =========================================================
+   LEGEND POPUP CLOSE
+========================================================= */
+
+.legend-popup-close {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    border: none;
+
+    border-radius: 50%;
+
+    font-size: 45px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 100002;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   LEGEND CLOSE HOVER
+========================================================= */
+
+.legend-popup-close:hover {
+    background: rgba(255, 255, 255, 0.20);
+
+    transform: scale(1.1);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    /* AMENITIES */
+
+    .amenities {
+        padding: 60px 0;
     }
 
-    .amenities-box{
-        padding:40px 30px;
-        border-radius:16px;
+    .amenities-box {
+        padding: 50px 0 55px;
     }
 
-    .amenities-title h2{
-        font-size:36px;
+    .amenities-title h2 {
+        font-size: 32px;
     }
 
-    .amenities-title p{
-        font-size:19px;
-        letter-spacing:1.5px;
+    .amenities-title p {
+        font-size: 18px;
     }
 
-    .amenities-slider{
-        padding:20px 55px;
+    .amenities-slider {
+        padding: 20px 60px 25px;
     }
 
-    .card{
-        flex:0 0 240px;
-        height:215px;
-        padding:25px 15px;
+    .amenities .card {
+        width: 270px;
+        min-width: 270px;
+        max-width: 270px;
+        flex-basis: 270px;
     }
 
-    .amenity-img{
-        height:95px;
+
+    /* AMENITY POPUP */
+
+    #amenityPopupImg {
+        max-width: 82vw;
+        max-height: 75vh;
     }
 
-    .specific-frame{
-        height:500px;
+
+    /* LEGEND */
+
+    .legend-section {
+        padding: 60px 0;
+    }
+
+    .legend-title h2 {
+        font-size: 32px;
+    }
+
+    .legend-title p {
+        font-size: 18px;
+    }
+
+    .legend-slider {
+        padding: 50px 60px;
+    }
+
+    .legend-card {
+        width: 260px;
+        min-width: 260px;
+        flex-basis: 260px;
+    }
+
+    .legend-card img {
+        height: 165px;
+    }
+
+
+    /* POPUP */
+
+    #legendPopupImg {
+        max-width: 82vw;
+        max-height: 75vh;
     }
 }
 
 
-/* =========================
-   Tablets
-   992px and below
-========================= */
+/* =========================================================
+   MOBILE
+========================================================= */
 
-@media (max-width: 992px){
+@media (max-width: 768px) {
 
-    .amenities{
-        padding:45px 12px;
+    /* =========================
+       AMENITIES
+    ========================= */
+
+    .amenities {
+        padding: 50px 0;
     }
 
-    .amenities-box{
-        padding:35px 20px;
-        border-radius:15px;
+    .amenities-box {
+        padding: 40px 0 45px;
     }
 
-    .amenities-title{
-        margin-bottom:30px;
+    .amenities-title {
+        margin-bottom: 30px;
+        padding: 0 15px;
     }
 
-    .amenities-title h2{
-        font-size:32px;
-        letter-spacing:1.5px;
+    .amenities-title h2 {
+        font-size: 28px;
+        letter-spacing: 1px;
     }
 
-    .amenities-title p{
-        font-size:17px;
-        line-height:1.5;
-        letter-spacing:1px;
+    .amenities-title p {
+        font-size: 16px;
+        line-height: 1.5;
     }
 
-    .amenities-slider{
-        padding:18px 50px;
+    .amenities-slider {
+        padding: 15px 45px 20px;
     }
 
-    .cards{
-        gap:10px;
+    .amenities .cards {
+        gap: 15px;
     }
 
-    .card{
-        flex:0 0 220px;
-        height:205px;
-        padding:22px 15px;
+    .amenities .card {
+        width: 240px;
+        min-width: 240px;
+        max-width: 240px;
+
+        flex-basis: 240px;
+
+        height: 240px;
+
+        padding: 20px 15px;
     }
 
-    .amenity-img{
-        height:90px;
-        margin-bottom:15px;
+    .amenities .amenity-img {
+        height: 135px;
+        margin-bottom: 15px;
     }
 
-    .card h5{
-        font-size:14px;
+    .amenities .card h5 {
+        font-size: 14px;
     }
 
-    .slider-btn{
-        width:40px;
-        height:40px;
-        font-size:22px;
+    .amenities .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
     }
 
-    .prev{
-        left:8px;
+    .amenities .slider-btn.prev {
+        left: 3px;
     }
 
-    .next{
-        right:8px;
+    .amenities .slider-btn.next {
+        right: 3px;
     }
 
-    .image-popup img{
-        max-width:92%;
-        max-height:85%;
+
+    /* =========================
+       AMENITY POPUP
+    ========================= */
+
+    .amenity-popup {
+        padding: 10px;
     }
 
-    .close-btn{
-        top:15px;
-        right:20px;
-        font-size:45px;
+    .amenity-popup-container {
+        width: 100%;
+        height: 90vh;
     }
 
-    .specific-frame{
-        height:480px;
-    }
-}
-
-
-/* =========================
-   Mobile Landscape
-   768px and below
-========================= */
-
-@media (max-width: 768px){
-
-    .amenities{
-        padding:35px 10px;
+    #amenityPopupImg {
+        max-width: 82vw;
+        max-height: 70vh;
     }
 
-    .amenities-box{
-        padding:30px 12px;
-        border-radius:14px;
+    .amenity-popup-caption {
+        max-width: 78vw;
+        font-size: 14px;
     }
 
-    .amenities-title{
-        margin-bottom:25px;
+    .amenity-popup-btn {
+        width: 43px;
+        height: 43px;
+        font-size: 22px;
     }
 
-    .amenities-title h2{
-        font-size:28px;
-        letter-spacing:1px;
+    .amenity-popup-prev {
+        left: 8px;
     }
 
-    .amenities-title p{
-        font-size:15px;
-        letter-spacing:.7px;
-        line-height:1.5;
+    .amenity-popup-next {
+        right: 8px;
     }
 
-    .amenities-slider{
-        padding:15px 45px;
+    .amenity-popup-close {
+        top: 10px;
+        right: 10px;
+
+        width: 42px;
+        height: 42px;
+
+        font-size: 35px;
     }
 
-    .cards{
-        gap:8px;
+
+    /* =========================
+       LEGEND
+    ========================= */
+
+    .legend-section {
+        padding: 50px 0;
     }
 
-    .card{
-        flex:0 0 200px;
-        height:190px;
-        padding:20px 12px;
-        border-radius:12px;
+    .legend-title {
+        margin-bottom: 30px;
+        padding: 0 15px;
     }
 
-    .amenity-img{
-        width:100%;
-        height:80px;
-        margin-bottom:12px;
+    .legend-title h2 {
+        font-size: 27px;
+        margin-bottom: 10px;
     }
 
-    .card h5{
-        font-size:13px;
-        letter-spacing:.7px;
+    .legend-title p {
+        padding: 0;
+        font-size: 16px;
+        line-height: 1.5;
     }
 
-    .slider-btn{
-        width:36px;
-        height:36px;
-        font-size:20px;
+    .legend-slider {
+        padding: 45px 45px;
     }
 
-    .prev{
-        left:5px;
+    .legend-track {
+        gap: 15px;
     }
 
-    .next{
-        right:5px;
+    .legend-card {
+        width: 240px;
+        min-width: 240px;
+        flex-basis: 240px;
     }
 
-    .image-popup{
-        padding:15px;
+    .legend-card img {
+        height: 150px;
     }
 
-    .image-popup img{
-        max-width:95%;
-        max-height:85%;
-        border-radius:6px;
+    .legend-card p {
+        min-height: 70px;
+
+        padding: 12px;
+
+        font-size: 14px;
+
+        line-height: 1.35;
     }
 
-    .close-btn{
-        top:10px;
-        right:15px;
-        font-size:40px;
+    .legend-slide-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
     }
 
-    .specific-frame{
-        height:450px;
-    }
-}
-
-
-/* =========================
-   Mobile Phones
-   576px and below
-========================= */
-
-@media (max-width: 576px){
-
-    .amenities{
-        padding:25px 7px;
+    .legend-prev {
+        left: 5px;
     }
 
-    .amenities-box{
-        padding:25px 8px;
-        border-radius:12px;
+    .legend-next {
+        right: 5px;
     }
 
-    .amenities-title{
-        margin-bottom:20px;
+
+    /* =========================
+       LEGEND POPUP
+    ========================= */
+
+    .legend-popup {
+        padding: 10px;
     }
 
-    .amenities-title h2{
-        font-size:24px;
-        letter-spacing:1px;
+    .legend-popup-container {
+        width: 100%;
+        height: 90%;
     }
 
-    .amenities-title p{
-        font-size:13px;
-        letter-spacing:.5px;
-        line-height:1.6;
+    #legendPopupImg {
+        max-width: 82vw;
+        max-height: 70vh;
     }
 
-    .amenities-slider{
-        padding:12px 40px;
+    .legend-popup-caption {
+        font-size: 14px;
+        max-width: 78vw;
     }
 
-    .cards{
-        gap:8px;
+    .legend-popup-btn {
+        width: 43px;
+        height: 43px;
+        font-size: 22px;
     }
 
-    .card{
-        flex:0 0 175px;
-        height:175px;
-        padding:15px 10px;
-        border-radius:10px;
+    .legend-popup-prev {
+        left: 8px;
     }
 
-    .amenity-img{
-        height:70px;
-        margin-bottom:10px;
-        border-radius:7px;
+    .legend-popup-next {
+        right: 8px;
     }
 
-    .card h5{
-        font-size:11px;
-        letter-spacing:.5px;
-    }
+    .legend-popup-close {
+        top: 10px;
+        right: 10px;
 
-    .slider-btn{
-        width:32px;
-        height:32px;
-        font-size:18px;
-    }
+        width: 42px;
+        height: 42px;
 
-    .prev{
-        left:4px;
-    }
-
-    .next{
-        right:4px;
-    }
-
-    /* Full-screen image popup */
-    .image-popup{
-        padding:10px;
-    }
-
-    .image-popup img{
-        max-width:96%;
-        max-height:88%;
-        border-radius:5px;
-    }
-
-    .close-btn{
-        top:8px;
-        right:12px;
-        font-size:36px;
-    }
-
-    .specific-frame{
-        height:420px;
+        font-size: 35px;
     }
 }
 
 
-/* =========================
-   Very Small Phones
-   400px and below
-========================= */
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
 
-@media (max-width: 400px){
+@media (max-width: 480px) {
 
-    .amenities{
-        padding:20px 5px;
+    /* =========================
+       AMENITIES
+    ========================= */
+
+    .amenities {
+        padding: 40px 0;
     }
 
-    .amenities-box{
-        padding:20px 5px;
+    .amenities-box {
+        padding: 35px 0 40px;
     }
 
-    .amenities-title h2{
-        font-size:21px;
+    .amenities-title h2 {
+        font-size: 25px;
     }
 
-    .amenities-title p{
-        font-size:12px;
+    .amenities-title p {
+        font-size: 14px;
     }
 
-    .amenities-slider{
-        padding:10px 36px;
+    .amenities-slider {
+        padding: 15px 40px 20px;
     }
 
-    .card{
-        flex:0 0 160px;
-        height:165px;
+    .amenities .cards {
+        gap: 12px;
     }
 
-    .amenity-img{
-        height:65px;
+    .amenities .card {
+        width: 220px;
+        min-width: 220px;
+        max-width: 220px;
+
+        flex-basis: 220px;
+
+        height: 225px;
     }
 
-    .card h5{
-        font-size:10px;
+    .amenities .amenity-img {
+        height: 125px;
     }
 
-    .slider-btn{
-        width:30px;
-        height:30px;
-        font-size:17px;
+    .amenities .slider-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 19px;
     }
 
-    .prev{
-        left:3px;
+    .amenities .slider-btn.prev {
+        left: 2px;
     }
 
-    .next{
-        right:3px;
+    .amenities .slider-btn.next {
+        right: 2px;
     }
 
-    .specific-frame{
-        height:400px;
+
+    /* =========================
+       AMENITY POPUP
+    ========================= */
+
+    .amenity-popup {
+        padding: 5px;
+    }
+
+    .amenity-popup-container {
+        height: 88vh;
+    }
+
+    #amenityPopupImg {
+        max-width: 78vw;
+        max-height: 65vh;
+    }
+
+    .amenity-popup-caption {
+        max-width: 72vw;
+        font-size: 12px;
+    }
+
+    .amenity-popup-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .amenity-popup-prev {
+        left: 5px;
+    }
+
+    .amenity-popup-next {
+        right: 5px;
+    }
+
+    .amenity-popup-close {
+        top: 8px;
+        right: 8px;
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 31px;
+    }
+
+
+    /* =========================
+       LEGEND
+    ========================= */
+
+    .legend-section {
+        padding: 40px 0;
+    }
+
+    .legend-title {
+        margin-bottom: 25px;
+    }
+
+    .legend-title h2 {
+        font-size: 24px;
+    }
+
+    .legend-title p {
+        font-size: 14px;
+        margin-bottom: 0;
+    }
+
+    .legend-slider {
+        padding: 40px 38px;
+    }
+
+    .legend-track {
+        gap: 12px;
+    }
+
+    .legend-card {
+        width: 220px;
+        min-width: 220px;
+        flex-basis: 220px;
+    }
+
+    .legend-card img {
+        height: 135px;
+    }
+
+    .legend-card p {
+        min-height: 65px;
+
+        padding: 10px;
+
+        font-size: 13px;
+    }
+
+    .legend-slide-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 19px;
+    }
+
+    .legend-prev {
+        left: 4px;
+    }
+
+    .legend-next {
+        right: 4px;
+    }
+
+
+    /* =========================
+       LEGEND POPUP
+    ========================= */
+
+    #legendPopupImg {
+        max-width: 78vw;
+        max-height: 65vh;
+    }
+
+    .legend-popup-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .legend-popup-prev {
+        left: 5px;
+    }
+
+    .legend-popup-next {
+        right: 5px;
+    }
+
+    .legend-popup-close {
+        top: 8px;
+        right: 8px;
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 31px;
+    }
+
+    .legend-popup-caption {
+        font-size: 12px;
+        max-width: 72vw;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .amenities-slider {
+        padding-left: 38px;
+        padding-right: 38px;
+    }
+
+    .amenities .card {
+        width: 210px;
+        min-width: 210px;
+        max-width: 210px;
+
+        flex-basis: 210px;
+    }
+
+    .amenity-popup-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .amenity-popup-prev {
+        left: 3px;
+    }
+
+    .amenity-popup-next {
+        right: 3px;
+    }
+
+    .legend-slider {
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    .legend-card {
+        width: 210px;
+        min-width: 210px;
+
+        flex-basis: 210px;
+    }
+
+    .legend-popup-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .legend-popup-prev {
+        left: 3px;
+    }
+
+    .legend-popup-next {
+        right: 3px;
     }
 }
