@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saventure : Interior Design, Architecture & Digital Marketing...</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+</head>
+<body>
+
+<section class="amenities">
+
+<div class="amenities-box">
+
+        <div class="amenities-title">
+            <h2>AMENITIES</h2>
+            <p>Where the simplicity of the land meets the luxury of leisure.</p>
+        </div>
+
+<!-- ICON BOXES -->
+
+<div class="amenities-slider">
+
+    <button class="slider-btn prev">&#10094;</button>
+
+<div class="cards">
+
+<div class="card">
+
+    <img src="images/security.jpg"
+         alt="24/7 Security"
+         class="amenity-img"
+         onclick="openImage('images/security.jpg')">
+
+    <h5>24/7 SECURITY</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/children.jpg"
+         alt="Children's Play Area"
+         class="amenity-img"
+         onclick="openImage('images/children.jpg')">
+
+    <h5>CHILDREN'S PLAY AREA</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/library.jpg"
+         alt="Library"
+         class="amenity-img"
+         onclick="openImage('images/library.jpg')">
+
+    <h5>LIBRARY</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/swimming.jpg"
+         alt="Swimming Pool"
+         class="amenity-img"
+         onclick="openImage('images/swimming.jpg')">
+
+    <h5>SWIMMING POOL</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/gymnasium.jpg"
+         alt="Gymnasium"
+         class="amenity-img"
+         onclick="openImage('images/gymnasium.jpg')">
+
+    <h5>GYMNASIUM</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/table.jpg"
+         alt="Table"
+         class="amenity-img"
+         onclick="openImage('images/table.jpg')">
+
+    <h5>TABLE-TENNIS</h5>
+
+</div>
+
+
+<div class="card">
+
+    <img src="images/spa.jpg"
+         alt="Spa"
+         class="amenity-img"
+         onclick="openImage('images/spa.jpg')">
+
+    <h5>SPA</h5>
+
+</div>
+
+<div class="card">
+
+    <img src="images/jacuzzi.jpg"
+         alt="Jacuzzi"
+         class="amenity-img"
+         onclick="openImage('images/jacuzzi.jpg')">
+
+    <h5>JACUZZI</h5>
+
+</div>
+
+
+</div>
+
+ <button class="slider-btn next">&#10095;</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Image Popup -->
+
+<div class="image-popup" id="imagePopup">
+
+    <span class="close-btn" onclick="closeImage()">&times;</span>
+
+    <img id="popupImage" src="" alt="Amenity Image">
+
+</div>
+
+<script>
+
+const popup = document.getElementById("imagePopup");
+const popupImage = document.getElementById("popupImage");
+
+function openImage(image){
+    popup.classList.add("active");
+    popupImage.src = image;
+}
+
+function closeImage(){
+    popup.classList.remove("active");
+}
+
+popup.addEventListener("click",function(e){
+    if(e.target===popup){
+        closeImage();
+    }
+});
+
+document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){
+        closeImage();
+    }
+});
+
+document.querySelectorAll(".amenities-slider").forEach(slider=>{
+
+    const track=slider.querySelector(".cards");
+    const next=slider.querySelector(".next");
+    const prev=slider.querySelector(".prev");
+
+    const scrollAmount=270;
+
+    next.addEventListener("click",()=>{
+
+        track.scrollBy({
+            left:scrollAmount,
+            behavior:"smooth"
+        });
+
+    });
+
+    prev.addEventListener("click",()=>{
+
+        track.scrollBy({
+            left:-scrollAmount,
+            behavior:"smooth"
+        });
+
+    });
+
+    setInterval(()=>{
+
+        if(track.scrollLeft+track.clientWidth>=track.scrollWidth-5){
+
+            track.scrollTo({
+                left:0,
+                behavior:"smooth"
+            });
+
+        }else{
+
+            track.scrollBy({
+                left:scrollAmount,
+                behavior:"smooth"
+            });
+
+        }
+
+    },3000);
+
+});
+
+</script>
+
+
+<!-- EMBED ABOUT-US DESIGN -->
+
+<iframe 
+    src="https://saventureinfratech234-boop.github.io/specifications/" 
+    class="specific-frame"
+    title="About Saventure Infra Tech Page">
+</iframe>
+
+</body>
+</html>
